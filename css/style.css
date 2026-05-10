@@ -1,0 +1,187 @@
+body{
+     font-family: "Saira", sans-serif;
+     font-size: medium;
+}
+.social-icons {
+  display: flex;
+  gap: 15px;  
+}
+.social-icons a {
+  width: 50px;
+  height: 30px;
+}
+
+.social-icons i {
+  font-size: 20px;
+}
+.logo img{
+    width: 180px !important;
+    height: auto;
+}
+.navbar-brand{
+    margin-right: auto;
+}
+.banner {
+  position: relative;
+  background: url('../images/hero.jpg') no-repeat center/cover;
+   background-size: cover;
+  height: 400px;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  overflow: hidden;
+   text-align: center;
+}
+.banner::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0,0,0,0.5);
+}
+.banner h1,
+.banner p,
+.banner-content {
+  position: relative;
+  z-index: 1;
+   text-align: center;
+  color: white;
+}
+.banner {
+  margin-bottom: 0;
+}
+h2 {
+  margin-top: 0;
+}
+/* Remove extra gap above */
+.container {
+  margin-top: 0;
+}
+.info-box {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  background: #f9f9f9;
+  transition: 0.3s;
+}
+.section3 {
+  background-image: url("../images/gallery7.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+  width: 100%;
+  margin-top: 50px;
+}
+.section3 .overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.section3 .content {
+  color: white;
+}
+.section3 .btn {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: orange;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+.section-heading {
+  text-align: center;
+  margin: 40px 0 20px;
+  font-size: 28px;
+}
+.section-heading {
+  text-align: center;
+  margin: 40px 0 20px;
+}
+.section4 {
+  display: flex;
+  gap: 30px;          
+  padding: 0 40px; 
+}
+.section4 .left,
+.section4 .right {
+  width: 50%;
+  padding: 20px;
+  background: #e6e6e6;  
+}
+.section4 form {
+  display: flex;
+  flex-direction: column;
+}
+.section4 input,
+.section4 textarea {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: none;
+}
+.section4 textarea {
+  height: 120px;
+}
+.section4 button {
+  padding: 12px;
+  background: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.footer {
+  background: #e6e6e6;
+  padding: 40px;
+  margin-top: 40px;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.footer-logo {
+  width: 120px;
+  margin-bottom: 15px;
+}
+.footer .social-icons a {
+  margin-right: 10px;
+  font-size: 18px;
+  color: black;
+  text-decoration: none;
+}
+.footer-links {
+  display: flex;
+  gap: 40px;
+}
+.footer-links h5 {
+  margin-bottom: 10px;
+}
+.footer-links p {
+  margin: 5px 0;
+  cursor: pointer;
+}
+.footer-right {
+  display: flex;
+  flex-direction: column;
+}
+.footer-right input {
+  width: 100%;
+  margin-bottom: 10px;
+}
+.footer-right button {
+  background-color: blue !important;
+  color: white;
+  border: none;
+}
+.footer-bottom {
+  text-align: center;     
+  margin-top: 30px;        
+  padding-top: 15px;       
+  border-top: 1px solid #ccc;
+}
